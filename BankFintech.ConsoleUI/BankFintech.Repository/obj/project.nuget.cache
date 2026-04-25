@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "9XOG6YgFAM0=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ASUS\\Desktop\\TM-Bank-System\\BankFintech.ConsoleUI\\BankFintech.Repository\\BankFintech.Repository.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ASUS\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

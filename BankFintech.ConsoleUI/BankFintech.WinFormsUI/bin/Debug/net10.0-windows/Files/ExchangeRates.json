@@ -1,0 +1,42 @@
+[
+  {
+    "fromCurrency": 0,
+    "toCurrency": 2,
+    "rate": 2.68,
+    "lastUpdated": "2026-04-25T12:23:56.6355632Z",
+    "id": "acc42c49-7c68-46b8-8180-f3c21f9d3fc1",
+    "createdAt": "2026-04-25T12:23:56.6355682Z",
+    "updatedAt": "2026-04-25T12:23:56.6355683Z",
+    "isDeleted": false
+  },
+  {
+    "fromCurrency": 1,
+    "toCurrency": 2,
+    "rate": 2.95,
+    "lastUpdated": "2026-04-25T12:23:56.6357239Z",
+    "id": "628b38d1-6441-4281-bc07-0796e2c3bc93",
+    "createdAt": "2026-04-25T12:23:56.6357247Z",
+    "updatedAt": "2026-04-25T12:23:56.6357248Z",
+    "isDeleted": false
+  },
+  {
+    "fromCurrency": 0,
+    "toCurrency": 1,
+    "rate": 0.92,
+    "lastUpdated": "2026-04-25T12:23:56.6357252Z",
+    "id": "e8136dae-cc4a-4824-b067-81e5a5b43c38",
+    "createdAt": "2026-04-25T12:23:56.6357254Z",
+    "updatedAt": "2026-04-25T12:23:56.6357255Z",
+    "isDeleted": false
+  },
+  {
+    "fromCurrency": 2,
+    "toCurrency": 0,
+    "rate": 0.37,
+    "lastUpdated": "2026-04-25T12:23:56.6357257Z",
+    "id": "6e987b8b-8feb-4b3d-a5d1-281351369eb9",
+    "createdAt": "2026-04-25T12:23:56.6357258Z",
+    "updatedAt": "2026-04-25T12:23:56.6357258Z",
+    "isDeleted": false
+  }
+]

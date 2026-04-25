@@ -1,0 +1,13 @@
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\bin\Debug\net10.0\BankFintech.Data.deps.json
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\bin\Debug\net10.0\BankFintech.Data.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\bin\Debug\net10.0\BankFintech.Data.pdb
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.sourcelink.json
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\refint\BankFintech.Data.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\BankFintech.Data.pdb
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Data\obj\Debug\net10.0\ref\BankFintech.Data.dll

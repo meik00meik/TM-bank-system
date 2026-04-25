@@ -1,0 +1,16 @@
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\bin\Debug\net10.0\BankFintech.Repository.deps.json
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\bin\Debug\net10.0\BankFintech.Repository.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\bin\Debug\net10.0\BankFintech.Repository.pdb
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\bin\Debug\net10.0\BankFintech.Data.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\bin\Debug\net10.0\BankFintech.Data.pdb
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.csproj.AssemblyReference.cache
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.sourcelink.json
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFint.D709F486.Up2Date
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\refint\BankFintech.Repository.dll
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\BankFintech.Repository.pdb
+C:\Users\ASUS\Desktop\TM-Bank-System\BankFintech.ConsoleUI\BankFintech.Repository\obj\Debug\net10.0\ref\BankFintech.Repository.dll

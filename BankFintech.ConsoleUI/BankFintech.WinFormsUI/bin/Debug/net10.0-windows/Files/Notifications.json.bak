@@ -1,0 +1,26 @@
+[
+  {
+    "userId": "1133d4aa-0551-4f57-92cb-b72083e506fd",
+    "type": 8,
+    "title": "Welcome",
+    "message": "Your account has been created successfully.",
+    "isRead": false,
+    "sentAt": "2026-04-25T18:01:42.788573Z",
+    "id": "7db8a391-c0a0-49c8-89f2-660f4b00e2bc",
+    "createdAt": "2026-04-25T18:01:42.7885739Z",
+    "updatedAt": "2026-04-25T18:01:42.7887827Z",
+    "isDeleted": false
+  },
+  {
+    "userId": "46c58a64-2003-47b6-ad84-f0261f38ace7",
+    "type": 8,
+    "title": "Welcome",
+    "message": "Your account has been created successfully.",
+    "isRead": false,
+    "sentAt": "2026-04-25T18:14:26.6590946Z",
+    "id": "437483fa-c539-4619-a4c1-37c46b9436c7",
+    "createdAt": "2026-04-25T18:14:26.6590955Z",
+    "updatedAt": "2026-04-25T18:14:26.6590968Z",
+    "isDeleted": false
+  }
+]

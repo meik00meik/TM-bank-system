@@ -1,0 +1,18 @@
+[
+  {
+    "defaultTransferFeePercent": 0.5,
+    "maxDailyTransferLimit": 100000,
+    "maintenanceMode": false,
+    "bankName": "BankFintech",
+    "supportedCurrencies": [
+      0,
+      1,
+      2
+    ],
+    "defaultLanguage": 0,
+    "id": "702b7075-d69a-4761-b912-82e469e9d305",
+    "createdAt": "2026-04-25T12:23:55.8670496Z",
+    "updatedAt": "2026-04-25T12:23:55.8670505Z",
+    "isDeleted": false
+  }
+]

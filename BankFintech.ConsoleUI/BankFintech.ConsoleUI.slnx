@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="BankFintech.Data/BankFintech.Data.csproj" />
+  <Project Path="BankFintech.Repository/BankFintech.Repository.csproj" />
+  <Project Path="BankFintech.Service/BankFintech.Service.csproj" />
+  <Project Path="BankFintech.WinFormsUI/BankFintech.WinFormsUI.csproj" Id="a0e03300-6e1a-4447-b225-203495c70653" />
+</Solution>

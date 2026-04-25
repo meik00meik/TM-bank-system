@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.1.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BankFintech.Data\BankFintech.Data.csproj" />
+    <ProjectReference Include="..\BankFintech.Repository\BankFintech.Repository.csproj" />
+    <ProjectReference Include="..\BankFintech.Service\BankFintech.Service.csproj" />
+  </ItemGroup>
+
+</Project>

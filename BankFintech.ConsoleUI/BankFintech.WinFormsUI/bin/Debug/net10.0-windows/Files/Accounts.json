@@ -1,0 +1,32 @@
+[
+  {
+    "accountNumber": "GE237551891867700087",
+    "currency": 2,
+    "balance": 1000,
+    "reservedAmount": 0,
+    "availableBalance": 1000,
+    "userId": "42f47349-2719-4947-8a78-a333a05d9c02",
+    "status": 0,
+    "dailyLimit": 50000,
+    "transactionIds": [],
+    "id": "429a9005-33f7-42f1-8eb7-f76af7799d13",
+    "createdAt": "2026-04-25T12:24:15.0360145Z",
+    "updatedAt": "2026-04-25T12:24:15.0385043Z",
+    "isDeleted": false
+  },
+  {
+    "accountNumber": "GE741815098869672617",
+    "currency": 2,
+    "balance": 1000,
+    "reservedAmount": 0,
+    "availableBalance": 1000,
+    "userId": "8d80e1e0-1a2d-40ac-9553-72663ce28038",
+    "status": 0,
+    "dailyLimit": 50000,
+    "transactionIds": [],
+    "id": "223dd4ce-808b-4b77-a5d6-c0e05ddd83c2",
+    "createdAt": "2026-04-25T12:28:23.8213814Z",
+    "updatedAt": "2026-04-25T12:28:23.8243404Z",
+    "isDeleted": false
+  }
+]
